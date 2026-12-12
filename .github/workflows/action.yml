@@ -2,7 +2,7 @@ name: Lotto Buy Bot (로또 구매봇)
 
 on:
   schedule:
-    - cron: "50 23 * * 5" # UTC 23:50 = KST 08:50 (토요일 아침)
+    - cron: "50 23 * * 4" # UTC Thu 23:50 = KST Fri 08:50 (추첨 전날, 지연 여유 확보)
   workflow_dispatch:
 
 jobs:
